@@ -6,68 +6,56 @@
 A simple desktop task manager built for focus. Organize tasks into time-based sectors instead of one overwhelming list, so you can see what matters now and what can wait.
 Inspired by Carl Pullein's Time Sector System, adapted for desktop workflows.
 
-<p align="center">
-  <img src="screenshots/main-window.png" alt="Sector logo" width="800" height="600" style="border-radius:16px;">
-</p>
+Version 2.0 is a new app, rewritten from scratch as a native Linux app (GTK 4 and libadwaita). Your to-dos stay on your computer: no account, no server.
 
 ## How It Works
-Sectors organizes your tasks into clear time horizons:
+Sectors organizes your to-dos into clear time horizons:
 
 - Inbox - Capture everything first
-- Today - What you're doing today (2+8 priority system)
-- This Week - Tasks for this week
+- Today - What you're doing today, split into morning, afternoon and evening
+- This Week - To-dos for this week
 - Next Week - Next week's work
 - This Month - This month's projects
 - Next Month - Planning ahead
 - Long Term - Future goals
-- Routines - Recurring tasks
+- Repeating - To-dos that come back on a schedule
 
-Tasks live in one sector at a time. Move them forward as you plan your day and week.
+Each to-do lives in one sector at a time. Move it forward as you plan your day and week, and use the Weekly Review to go through everything once a week.
 
 ## Features
-✅ Time-based task organization
-🏷️ Tags, priorities, and due dates
-📝 Notes with Markdown support
-🔍 Fast search across all tasks
-🔄 Recurring routines with auto-generation
-🎯 Goal tracking with task linking
-💾 Local storage - your data stays on your machine
-🎨 Multiple themes for comfortable viewing
+- ✅ Time-based lists, plus projects, areas and headings
+- ⌨️ Quick Entry from anywhere with a keyboard shortcut
+- 🗣️ Type in plain words: "Pay rent tomorrow at 9am #Home @bills every month"
+- 🔄 Repeating to-dos, on a schedule or after completion
+- 🔔 Reminders as desktop notifications
+- ☑️ Checklists, notes with Markdown, deadlines and tags
+- 📅 Your calendars' events in Today and Upcoming
+- 🗂️ Weekly Review, one item at a time
+- 🖱️ Drag and drop, multi-select, undo and redo
+- 🎨 Themes: Sectors, Calm, Gruvbox, Nord, Solarized, Dracula, Catppuccin, light or dark
+- 💾 Local storage - your data stays on your machine
 
 ## Downloads
-Get the latest version from the Releases page:
+Get the latest version from the [Releases page](https://github.com/mmarco2121/sectors/releases/latest):
 
-Windows: Sectors-1.1.0.exe
+Linux (.deb): `sectors_2.0.0_amd64.deb`
 
-Linux (.deb): Sectors_1.1.0-1_amd64.deb
-
-Linux (Flatpak): Sectors-1.1.0.flatpak
+Needs Ubuntu 24.04, Linux Mint 22, Debian 13 or newer (GTK 4.14 and libadwaita 1.5).
 
 ## Installation
-Windows: Download the EXE and run it. If Windows SmartScreen warns you, click "More info" then "Run anyway".
-
-Linux (.deb): Download and install via your software center, or:
+Download the .deb, then in a terminal, in the folder you downloaded it to:
 ```bash
-sudo dpkg -i Sectors_1.1.0-1_amd64.deb
+sudo apt install ./sectors_2.0.0_amd64.deb
 ```
-Linux (Flatpak): Download and install:
-```bash
-flatpak install Sectors-1.1.0.flatpak
-```
-## The 2+8 System
-In the Today sector, the app enforces focus:
-- Maximum 2 Must Do tasks
-- Up to 8 Should Do tasks
-- Unlimited Could Do tasks
+This also replaces Sectors 1.x if you had it installed. Open Sectors from your app menu.
 
-This constraint forces you to choose what truly matters each day.
+The older 1.1.0 version (Windows, .deb and Flatpak) is still on the [1.1.0 release page](https://github.com/mmarco2121/sectors/releases/tag/v1.1.0).
 
 ## Quick Start
-- Add tasks to your Inbox
-- Process the Inbox - move tasks to appropriate sectors
-- In Today, pick your 2 Must Do tasks for the day
-- Work through your list and check off completed tasks
-- At day's end, move unfinished tasks to the right sector
+- Add to-dos to your Inbox (or press your Quick Entry shortcut from anywhere)
+- Process the Inbox - move each to-do to the right sector
+- Work through Today and check off what's done
+- Once a week, run the Weekly Review
 
 ## Status
 Sectors is early-stage software. Your feedback helps shape future versions.
